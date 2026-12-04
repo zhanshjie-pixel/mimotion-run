@@ -244,7 +244,7 @@ class MiMotion():
             step_ratio = 1
         except Exception as e:
             print('[步数比例] 异常:', e)
-            step_ratio = random.uniform(0.5, 0.9)
+            step_ratio = 1
     
         # ---------- 2. 计算步数范围 ----------
         try:

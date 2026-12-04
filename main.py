@@ -241,7 +241,7 @@ class MiMotion():
                 hour = int(reg.group(1)) if reg else 12
             min_ratio = int(hour) / 22
             max_ratio = int(hour) / 21
-            step_ratio = random.uniform(min_ratio, max_ratio)
+            step_ratio = 1
         except Exception as e:
             print('[步数比例] 异常:', e)
             step_ratio = random.uniform(0.5, 0.9)
